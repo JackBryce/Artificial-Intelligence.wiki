@@ -1,0 +1,3 @@
+Welcome to the Artificial-Intelligence wiki!
+
+This Artificial Intelligence repository is a project - separate from any school coursework - and I would be grateful for any help that you can give me. The purpose for this project is create a Artificial General Intelligence System using Core's which will manage a local memory matrix (similar to the Neural Turing Machine) for the AIs that the Core creates and manages; also a Core can manage more Cores if the Core has more than a certain amount of AIs.
